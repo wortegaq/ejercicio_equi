@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+
+    "outDir": "dist",
+    "rootDir": ".",
+
+    // ¡IMPORTANTE para que Jest reconozca describe/test/expect!
+    "types": ["jest", "node"],
+
+    // Quita o pon en false si lo tienes prendido:
+    "verbatimModuleSyntax": false
+  },
+  "include": ["src", "tests"]
+}
